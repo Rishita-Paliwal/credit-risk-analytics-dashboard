@@ -111,6 +111,49 @@ credit-risk-analytics-dashboard/
 ![Location Filter](powerbi/dashboard_screenshots/dashboard_location_filter.png)
 
 ---
+## Google Cloud Platform Integration
+
+This project uses Google Cloud Storage (GCS) to store analytical datasets and dashboard artifacts.
+
+### Cloud Storage Architecture
+
+```text
+credit-risk-dashboard-rishita-2026/
+│
+├── datasets/
+│   └── processed_credit_risk.csv
+│
+├── dashboard/
+│   └── Credit_Risk_Analytics_Dashboard.pbix
+│
+└── screenshots/
+```
+
+### Google Cloud Storage Bucket
+
+![Bucket Created](docs/gcp_screenshots/bucket_creation.png)
+
+### Bucket Folder Structure
+
+![Folder Structure](docs/gcp_screenshots/bucket_folders.png)
+
+### Dataset Stored in GCS
+
+![Dataset Upload](docs/gcp_screenshots/dataset_uploaded.png)
+
+### Power BI Dashboard Stored in GCS
+
+![Dashboard Upload](docs/gcp_screenshots/dashboard_file_uploaded.png)
+
+### Cloud Features Used
+
+* Google Cloud Storage (GCS)
+* Bucket Management
+* Object Storage
+* Dataset Storage
+* Dashboard Artifact Storage
+* Cloud-based Analytics Asset Management
+
 
 ## Key Business Insights
 
