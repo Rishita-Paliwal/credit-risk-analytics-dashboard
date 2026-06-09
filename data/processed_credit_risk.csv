@@ -1,0 +1,501 @@
+customer_id,age,income,credit_score,credit_utilization,missed_payments,delinquent_account,loan_balance,debt_to_income_ratio,employment_status,account_tenure,credit_card_type,location,month_1,month_2,month_3,month_4,month_5,month_6,risk_segment
+CUST0001,56,165580.0,398.0,0.39050193,3,0,16310.0,0.31739612,Employed,18,Student,Los Angeles,Late,Late,Missed,Late,Missed,Late,High Risk
+CUST0002,69,100999.0,493.0,0.31244403,6,1,17401.0,0.19609264,Self-employed,0,Standard,Phoenix,Missed,Missed,Late,Missed,On-time,On-time,High Risk
+CUST0003,46,188416.0,500.0,0.35993024,0,0,13761.0,0.30165494,Self-employed,1,Platinum,Chicago,Missed,Late,Late,On-time,Missed,Late,High Risk
+CUST0004,32,101672.0,413.0,0.37140036,3,0,88778.0,0.26479444,Unemployed,15,Platinum,Phoenix,Late,Missed,Late,Missed,Late,Late,High Risk
+CUST0005,60,38524.0,487.0,0.23471586,2,0,13316.0,0.51058348,Self-employed,11,Standard,Phoenix,Missed,On-time,Missed,Late,Late,Late,High Risk
+CUST0006,25,84042.0,700.0,0.65054043,6,0,48361.0,0.26068788,Unemployed,7,Gold,New York,On-time,Late,Missed,Missed,Missed,Late,Low Risk
+CUST0007,38,35056.0,354.0,0.39058094,3,0,4638.0,0.48426514,Employed,17,Platinum,New York,On-time,Missed,Missed,Late,Missed,Late,High Risk
+CUST0008,56,123215.0,415.0,0.53271467,5,0,55776.0,0.35869523,Employed,1,Student,New York,On-time,On-time,On-time,Late,Missed,Late,High Risk
+CUST0009,36,66991.0,405.0,0.41303485,5,1,45776.0,0.2198541,Employed,12,Student,Phoenix,On-time,On-time,On-time,Missed,Late,On-time,High Risk
+CUST0010,40,34870.0,679.0,0.36182392,4,0,93922.0,0.33308109,Employed,5,Business,Los Angeles,On-time,Missed,Missed,On-time,Missed,Missed,Medium Risk
+CUST0011,28,42532.0,340.0,0.83445585,4,0,82909.0,0.26955903,Unemployed,5,Student,Chicago,On-time,Late,Missed,Missed,On-time,Late,High Risk
+CUST0012,28,70479.0,679.0,0.68458644,3,0,75777.0,0.32421575,Unemployed,8,Business,Chicago,On-time,Missed,Missed,Late,On-time,Late,Medium Risk
+CUST0013,41,56975.0,320.0,0.12635992,0,0,15171.0,0.2286109,Employed,15,Standard,Los Angeles,Late,Late,Missed,Late,On-time,On-time,High Risk
+CUST0014,70,117023.0,528.0,0.10517251,5,0,95136.0,0.46901776,retired,10,Standard,Los Angeles,On-time,Missed,Missed,Missed,On-time,On-time,High Risk
+CUST0015,53,143148.0,617.0,0.70852177,0,0,2593.0,0.39253981,Unemployed,6,Standard,Chicago,Late,Missed,Late,Late,Late,Late,Medium Risk
+CUST0016,57,159356.0,601.0,0.39602932,0,0,1514.0,0.30317816,Self-employed,9,Gold,Houston,Missed,On-time,Late,Missed,Missed,Late,Medium Risk
+CUST0017,41,146484.0,543.0,0.17018353,3,0,74039.0,0.47291148,Self-employed,9,Gold,New York,Late,Missed,On-time,Missed,Missed,Late,High Risk
+CUST0018,20,183152.0,823.0,0.70914703,0,1,28018.0,0.30742792,Unemployed,19,Business,New York,On-time,On-time,Late,Late,On-time,Late,Low Risk
+CUST0019,39,81040.0,831.0,0.53382481,5,0,16034.0,0.4097625,Unemployed,17,Student,Chicago,Missed,On-time,On-time,Late,On-time,Missed,Low Risk
+CUST0020,70,181319.0,486.0,0.55031422,2,0,2420.0,0.30383006,retired,19,Student,Los Angeles,Late,Missed,Late,Late,Late,Missed,High Risk
+CUST0021,19,199402.0,783.0,0.66190785,4,0,43942.0,0.33938876,Self-employed,8,Standard,Houston,Late,Late,On-time,On-time,On-time,Late,Low Risk
+CUST0022,41,40351.0,690.0,0.23800457,2,1,2200.0,0.29185612,Unemployed,14,Platinum,Chicago,Missed,Missed,On-time,On-time,Late,Missed,Medium Risk
+CUST0023,61,154487.0,321.0,0.17369984,0,0,81757.0,0.30953014,Unemployed,3,Gold,New York,Late,On-time,On-time,On-time,Late,On-time,High Risk
+CUST0024,47,108468.0,538.0,0.81619086,2,1,45776.0,0.31705319,retired,7,Gold,Phoenix,Late,Late,Late,On-time,Late,Late,High Risk
+CUST0025,55,41646.0,847.0,0.21256665,5,0,28018.0,0.23302682,retired,8,Standard,Los Angeles,On-time,Missed,Missed,Missed,Late,Late,Low Risk
+CUST0026,19,193998.0,515.0,0.25555244,5,0,45776.0,0.25989313,Employed,12,Gold,Phoenix,Late,Missed,On-time,Late,Missed,On-time,High Risk
+CUST0027,38,89740.0,789.0,0.29551292,0,0,89660.0,0.2783245,retired,8,Standard,Chicago,Missed,On-time,Missed,Missed,Missed,On-time,Low Risk
+CUST0028,50,136790.0,525.0,0.91598919,3,0,43870.0,0.3229711,Employed,3,Business,New York,Missed,On-time,Late,Late,Missed,On-time,High Risk
+CUST0029,29,86726.0,588.0,0.59867666,2,0,45776.0,0.2969421,Self-employed,16,Student,Houston,Late,Late,Missed,On-time,Late,On-time,High Risk
+CUST0030,39,88523.0,523.0,0.6930816,3,0,29561.0,0.41730325,Employed,15,Platinum,Phoenix,Late,On-time,On-time,On-time,Late,On-time,High Risk
+CUST0031,61,72458.0,374.0,0.53923351,3,0,60530.0,0.38471183,Employed,14,Student,Houston,On-time,Missed,Late,Missed,On-time,Missed,High Risk
+CUST0032,42,60106.0,385.0,0.37962256,1,0,46663.0,0.28036724,Unemployed,2,Student,New York,On-time,Late,Late,On-time,On-time,Missed,High Risk
+CUST0033,66,106362.0,806.0,0.62625826,0,1,11308.0,0.43817839,Unemployed,19,Business,Phoenix,Late,Late,Late,Late,Late,On-time,Low Risk
+CUST0034,44,99076.0,440.0,0.18867681,4,0,99005.0,0.48730206,Employed,4,Gold,Houston,Missed,Late,Late,Missed,On-time,Missed,High Risk
+CUST0035,59,69693.0,316.0,0.28094331,5,1,60278.0,0.1,retired,4,Platinum,Houston,On-time,Missed,Late,Late,On-time,Late,High Risk
+CUST0036,45,137402.0,464.0,0.64659504,5,0,65119.0,0.39322901,Unemployed,19,Gold,Phoenix,Missed,Missed,Missed,On-time,On-time,On-time,High Risk
+CUST0037,33,53756.0,521.0,0.22854895,0,0,36029.0,0.23070158,Employed,14,Student,New York,Late,Missed,Missed,On-time,On-time,Missed,High Risk
+CUST0038,32,181319.0,467.0,0.46218371,6,0,62010.0,0.3800748,Employed,17,Standard,Houston,Missed,On-time,On-time,On-time,Missed,On-time,High Risk
+CUST0039,64,183152.0,823.0,0.47129753,6,0,87164.0,0.42382379,Employed,14,Student,Chicago,Late,On-time,Late,Missed,Missed,On-time,Low Risk
+CUST0040,68,97750.0,352.0,0.3942676,6,0,91432.0,0.21230074,Employed,1,Gold,Phoenix,On-time,Late,Late,On-time,On-time,On-time,High Risk
+CUST0041,61,107658.0,372.0,0.10977631,4,0,44454.0,0.11476729,Self-employed,12,Student,Los Angeles,Late,Missed,Late,On-time,Late,Late,High Risk
+CUST0042,72,81617.0,359.0,0.37421422,5,0,11564.0,0.38354341,retired,3,Standard,Los Angeles,Late,On-time,Late,On-time,Missed,Missed,High Risk
+CUST0043,69,107658.0,792.0,0.33500633,0,1,11155.0,0.31354025,retired,9,Business,New York,On-time,Late,Late,Late,Missed,Missed,Low Risk
+CUST0044,74,66991.0,601.0,0.53228797,5,0,31198.0,0.13315613,Employed,12,Gold,Chicago,On-time,Late,On-time,Missed,Missed,Late,Medium Risk
+CUST0045,20,106267.0,751.0,0.52209811,3,0,86447.0,0.55295645,Unemployed,9,Student,Houston,On-time,Missed,On-time,Late,On-time,Late,Low Risk
+CUST0046,54,59238.0,401.0,0.57559229,2,1,45776.0,0.36244194,Unemployed,8,Gold,Los Angeles,On-time,Late,Missed,Missed,Late,On-time,High Risk
+CUST0047,68,153311.0,326.0,0.36480275,2,0,5626.0,0.36701,Employed,7,Business,New York,Missed,Missed,On-time,Late,Missed,Late,High Risk
+CUST0048,24,146800.0,637.0,0.60455559,5,0,2687.0,0.43658178,Employed,2,Student,Chicago,On-time,Late,On-time,Missed,On-time,On-time,Medium Risk
+CUST0049,38,97750.0,691.0,0.18879865,1,0,63375.0,0.24191761,retired,15,Student,Chicago,Late,On-time,On-time,On-time,Missed,Late,Medium Risk
+CUST0050,26,118033.0,469.0,0.13561905,4,0,92865.0,0.31304541,Employed,13,Gold,New York,Late,Missed,Missed,Late,On-time,Missed,High Risk
+CUST0051,56,169865.0,336.0,0.05,6,0,92183.0,0.16806781,Employed,8,Gold,New York,Missed,Late,On-time,Late,Late,On-time,High Risk
+CUST0052,35,109074.0,383.0,0.40014055,4,0,45776.0,0.23920516,Employed,10,Standard,Houston,Late,Missed,Late,Late,Missed,On-time,High Risk
+CUST0053,21,185806.0,823.0,0.34934036,4,0,45776.0,0.338566,Employed,2,Business,New York,Missed,Missed,Late,On-time,On-time,Missed,Low Risk
+CUST0054,42,194819.0,339.0,0.65786312,3,0,29427.0,0.13347153,Employed,4,Standard,Houston,Late,Missed,On-time,On-time,On-time,Missed,High Risk
+CUST0055,31,90353.0,711.0,0.37026748,4,0,69342.0,0.23637105,retired,9,Student,Houston,Late,On-time,On-time,On-time,Late,Late,Low Risk
+CUST0056,67,198401.0,715.0,0.55467527,2,0,17401.0,0.2072066,retired,12,Gold,Phoenix,On-time,Late,Late,On-time,Late,Late,Low Risk
+CUST0057,26,76629.0,673.0,0.66265932,3,0,35372.0,0.31420923,Employed,3,Student,Chicago,On-time,Late,Late,Late,Missed,On-time,Medium Risk
+CUST0058,43,107193.0,843.0,0.36273619,0,0,70793.0,0.35747013,Employed,12,Student,Chicago,Missed,Missed,Missed,Missed,Late,On-time,Low Risk
+CUST0059,70,81040.0,401.0,0.55961044,4,0,63443.0,0.37421528,retired,11,Platinum,Chicago,Late,Missed,Missed,Missed,Late,Missed,High Risk
+CUST0060,19,107658.0,538.0,0.70038551,4,0,37445.0,0.39988166,Employed,4,Platinum,Phoenix,On-time,Late,Missed,Late,Missed,On-time,High Risk
+CUST0061,37,140899.0,826.0,0.25236745,0,1,64950.0,0.43721169,Unemployed,9,Student,Houston,On-time,Missed,Late,Missed,Missed,On-time,Low Risk
+CUST0062,45,184160.0,475.0,0.50497047,4,0,49893.0,0.36072455,Employed,8,Gold,Houston,Late,Missed,On-time,On-time,Missed,Missed,High Risk
+CUST0063,64,155507.0,801.0,0.36359312,0,0,81202.0,0.48873359,retired,19,Student,New York,Missed,Late,Late,On-time,Late,On-time,Low Risk
+CUST0064,24,109074.0,739.0,0.26510202,3,0,54247.0,0.31195025,Self-employed,6,Platinum,Phoenix,Missed,Missed,Missed,Missed,On-time,Missed,Low Risk
+CUST0065,61,43251.0,773.0,0.19270965,2,0,86488.0,0.28266789,Unemployed,1,Gold,New York,On-time,Missed,Late,On-time,On-time,Late,Low Risk
+CUST0066,25,117634.0,815.0,0.26187029,0,0,95267.0,0.36073074,Employed,6,Student,Phoenix,Missed,On-time,Missed,Missed,Late,Missed,Low Risk
+CUST0067,64,107658.0,612.0,0.5120058,1,0,99005.0,0.27835888,retired,7,Business,New York,On-time,Late,On-time,Missed,On-time,On-time,Medium Risk
+CUST0068,52,172164.0,600.0,0.17783111,0,0,7468.0,0.48525647,Employed,6,Business,Los Angeles,Missed,Missed,On-time,Late,Late,Missed,Medium Risk
+CUST0069,31,107658.0,796.0,0.3898546,4,0,85026.0,0.41309835,Employed,13,Student,Chicago,Missed,Late,Missed,Late,Late,Missed,Low Risk
+CUST0070,34,81617.0,822.0,0.66263888,6,0,24917.0,0.37502781,Self-employed,18,Gold,Chicago,Late,Missed,On-time,On-time,On-time,Missed,Low Risk
+CUST0071,53,196415.0,797.0,0.58980219,6,1,77348.0,0.31314193,Employed,4,Student,Houston,On-time,On-time,Missed,Missed,On-time,Late,Low Risk
+CUST0072,67,159572.0,371.0,0.39389848,3,0,16310.0,0.25925228,Unemployed,17,Student,Los Angeles,Missed,On-time,On-time,Missed,On-time,On-time,High Risk
+CUST0073,57,136465.0,567.0,0.83793808,5,0,95303.0,0.3701325,Employed,19,Platinum,Chicago,Late,Late,Missed,On-time,On-time,Missed,High Risk
+CUST0074,21,36447.0,448.0,0.87860728,3,0,13355.0,0.18729026,Self-employed,11,Business,Houston,On-time,On-time,Missed,Late,On-time,Missed,High Risk
+CUST0075,19,159188.0,835.0,0.50522449,5,0,96507.0,0.45343635,Employed,16,Platinum,Los Angeles,On-time,On-time,On-time,Missed,On-time,On-time,Low Risk
+CUST0076,23,181267.0,542.0,0.05,6,0,24851.0,0.28223633,retired,12,Platinum,Chicago,Missed,Missed,Late,Missed,Late,On-time,High Risk
+CUST0077,71,107658.0,611.0,0.67728964,6,0,23908.0,0.33051067,Employed,1,Student,New York,Late,Missed,Late,On-time,Missed,Missed,Medium Risk
+CUST0078,59,59425.0,577.0,0.05,0,0,65548.0,0.20903989,Unemployed,12,Platinum,Phoenix,Missed,On-time,On-time,On-time,On-time,On-time,High Risk
+CUST0079,21,97844.0,728.0,0.79522922,2,0,82909.0,0.37229863,Employed,6,Business,Los Angeles,On-time,Missed,On-time,Late,On-time,Late,Low Risk
+CUST0080,71,115235.0,427.0,0.71671698,1,0,31454.0,0.25462584,Employed,9,Platinum,Houston,Missed,On-time,Late,On-time,On-time,Late,High Risk
+CUST0081,46,189358.0,824.0,0.8548425,3,0,4617.0,0.36492288,retired,5,Business,Los Angeles,Missed,Late,Late,On-time,Late,On-time,Low Risk
+CUST0082,35,88847.0,686.0,0.55205311,4,0,92329.0,0.37573935,retired,2,Platinum,Houston,Late,Late,Missed,On-time,Late,Late,Medium Risk
+CUST0083,43,172504.0,835.0,0.42772285,5,0,28298.0,0.23523679,Unemployed,2,Business,Los Angeles,On-time,Missed,Late,Late,Missed,Missed,Low Risk
+CUST0084,61,115235.0,820.0,0.40997977,4,0,10942.0,0.18764709,retired,17,Platinum,Houston,Late,Late,Missed,Late,Late,Late,Low Risk
+CUST0085,51,186230.0,336.0,0.39074797,2,0,51440.0,0.45318999,Employed,10,Platinum,Chicago,On-time,Missed,Late,On-time,Late,On-time,High Risk
+CUST0086,27,80215.0,572.0,0.69621373,5,0,12707.0,0.2807701,Employed,19,Gold,New York,Missed,Missed,On-time,Late,Missed,On-time,High Risk
+CUST0087,53,141131.0,601.0,0.6424543,3,1,92865.0,0.32248488,Unemployed,4,Business,Chicago,On-time,Missed,On-time,Late,On-time,Missed,Medium Risk
+CUST0088,31,188416.0,680.0,0.52404513,0,0,35598.0,0.34854645,retired,18,Business,New York,On-time,Late,On-time,Late,Missed,On-time,Medium Risk
+CUST0089,48,129585.0,458.0,0.35556374,4,0,51431.0,0.17462999,retired,18,Business,Chicago,On-time,Late,Missed,Late,Missed,On-time,High Risk
+CUST0090,65,127856.0,361.0,1.02584253,2,0,2200.0,0.34626661,Employed,14,Standard,Chicago,On-time,Late,On-time,Missed,Missed,On-time,High Risk
+CUST0091,32,90353.0,664.0,0.68247492,3,0,20525.0,0.30991265,Employed,15,Platinum,Los Angeles,On-time,Late,Late,On-time,On-time,Late,Medium Risk
+CUST0092,25,18709.0,444.0,0.18045762,6,0,44437.0,0.23564693,Employed,8,Business,Phoenix,Missed,Late,Late,On-time,On-time,Late,High Risk
+CUST0093,31,90353.0,372.0,0.3967488,6,0,59192.0,0.1843464,retired,3,Standard,Houston,Late,Late,Missed,On-time,Missed,On-time,High Risk
+CUST0094,40,107658.0,439.0,0.68635522,3,0,17401.0,0.36058856,Employed,14,Gold,Houston,On-time,Late,Missed,On-time,On-time,Late,High Risk
+CUST0095,74,35056.0,648.0,0.34009222,3,0,67236.0,0.4127712,Unemployed,11,Business,Houston,Missed,Late,Missed,Missed,Missed,On-time,Medium Risk
+CUST0096,57,90353.0,306.0,0.57030959,3,0,11251.0,0.31785905,retired,2,Business,New York,On-time,Late,Missed,Late,Missed,Missed,High Risk
+CUST0097,38,121357.0,742.0,0.69015926,5,0,8110.0,0.15655347,Self-employed,13,Standard,Houston,On-time,On-time,Missed,Missed,On-time,On-time,Low Risk
+CUST0098,33,152326.0,383.0,0.05,3,0,10778.0,0.19426672,Unemployed,16,Platinum,Houston,Missed,Late,On-time,On-time,Missed,On-time,High Risk
+CUST0099,62,189197.0,639.0,0.47839246,4,1,50183.0,0.25678763,Employed,18,Gold,Los Angeles,Missed,Late,On-time,Missed,On-time,Late,Medium Risk
+CUST0100,35,54298.0,495.0,0.48624183,2,0,13355.0,0.45646197,retired,5,Business,Chicago,Late,Missed,Missed,Late,Late,Late,High Risk
+CUST0101,64,106007.0,820.0,0.41758551,5,0,11061.0,0.27532493,Employed,3,Platinum,Houston,On-time,Late,Missed,Late,Late,Missed,Low Risk
+CUST0102,70,155734.0,563.0,0.56033903,3,0,79354.0,0.25314311,Self-employed,6,Gold,Phoenix,Late,Missed,Missed,Missed,Missed,On-time,High Risk
+CUST0103,41,163216.0,429.0,0.63150392,1,1,45776.0,0.13265152,retired,18,Student,Houston,Late,Missed,Late,Late,Missed,On-time,High Risk
+CUST0104,43,107658.0,679.0,0.52841019,1,0,60628.0,0.23433152,Employed,16,Student,New York,Late,On-time,Late,Late,Missed,Missed,Medium Risk
+CUST0105,42,178165.0,383.0,0.42523452,2,0,45776.0,0.17670637,Self-employed,15,Gold,New York,Missed,On-time,Missed,On-time,On-time,Late,High Risk
+CUST0106,62,99076.0,340.0,0.62652426,6,0,30443.0,0.19968202,retired,14,Standard,New York,Late,Late,Late,Missed,Missed,Missed,High Risk
+CUST0107,58,117023.0,339.0,0.50981068,0,0,42556.0,0.31199507,Employed,7,Gold,Houston,On-time,On-time,Late,Late,Late,On-time,High Risk
+CUST0108,46,127816.0,820.0,0.45385992,0,0,94000.0,0.25988358,Self-employed,18,Gold,Los Angeles,Missed,Missed,Late,On-time,On-time,Missed,Low Risk
+CUST0109,32,19748.0,354.0,0.23754412,6,0,29584.0,0.46994945,Employed,7,Standard,Phoenix,Missed,Late,On-time,Late,Missed,Late,High Risk
+CUST0110,62,170026.0,523.0,0.18746904,5,0,64950.0,0.40780034,Employed,17,Standard,Houston,Missed,Missed,On-time,Late,On-time,On-time,High Risk
+CUST0111,18,43732.0,474.0,0.23375404,5,0,76774.0,0.23911161,Self-employed,15,Platinum,Los Angeles,Missed,Missed,On-time,Late,Late,Late,High Risk
+CUST0112,42,16015.0,332.0,0.55566581,5,0,8828.0,0.20831822,Self-employed,19,Platinum,Los Angeles,Late,Missed,Late,Late,Late,On-time,High Risk
+CUST0113,24,153311.0,475.0,0.48418425,0,1,692.0,0.43826419,Employed,18,Standard,Houston,Missed,Late,Late,Late,Missed,On-time,High Risk
+CUST0114,26,107658.0,725.0,0.20394318,1,0,77743.0,0.46600425,Employed,9,Student,Houston,On-time,Late,Late,Late,On-time,On-time,Low Risk
+CUST0115,41,138961.0,826.0,0.62918357,0,0,32588.0,0.1,Self-employed,16,Student,Los Angeles,On-time,On-time,Missed,Late,Missed,Late,Low Risk
+CUST0116,18,121884.0,586.0,0.7748619,4,0,45776.0,0.30928576,retired,12,Gold,Los Angeles,On-time,Late,Late,Late,Missed,Late,High Risk
+CUST0117,61,19835.0,629.0,0.38030128,3,1,55980.0,0.27481217,Unemployed,12,Business,Los Angeles,Late,Late,Missed,Missed,Missed,Missed,Medium Risk
+CUST0118,25,84724.0,655.0,0.15180363,5,0,22510.0,0.36491201,Employed,6,Gold,Houston,Late,Late,On-time,Late,On-time,Late,Medium Risk
+CUST0119,41,125448.0,644.0,0.35817472,1,1,82909.0,0.49426681,Employed,9,Gold,Los Angeles,On-time,Late,On-time,Missed,Late,Missed,Medium Risk
+CUST0120,28,134156.0,584.0,0.67089213,2,0,30509.0,0.2515943,Employed,1,Business,New York,Late,Missed,Late,Late,On-time,Missed,High Risk
+CUST0121,68,190333.0,526.0,0.60970597,2,0,45776.0,0.1,Employed,3,Standard,Houston,Missed,On-time,Missed,On-time,On-time,Missed,High Risk
+CUST0122,34,125226.0,354.0,0.31551346,3,0,35598.0,0.35790077,Employed,5,Student,New York,Late,On-time,On-time,Late,Missed,On-time,High Risk
+CUST0123,25,80953.0,623.0,0.80423443,1,1,71588.0,0.43899641,Employed,17,Gold,Chicago,On-time,On-time,Missed,Missed,On-time,Missed,Medium Risk
+CUST0124,52,129692.0,522.0,0.76965601,0,0,36955.0,0.26962402,Self-employed,5,Business,Houston,Late,On-time,On-time,Late,On-time,Late,High Risk
+CUST0125,52,199402.0,427.0,0.35339879,0,1,45776.0,0.22949625,Employed,16,Platinum,Chicago,On-time,On-time,Late,On-time,Missed,Missed,High Risk
+CUST0126,50,90880.0,800.0,0.351342,4,1,89537.0,0.25627406,Employed,13,Gold,Los Angeles,On-time,On-time,Missed,Late,On-time,Late,Low Risk
+CUST0127,22,118081.0,623.0,0.38143441,4,0,16034.0,0.38502054,Employed,10,Student,Los Angeles,Late,On-time,Late,Missed,Late,On-time,Medium Risk
+CUST0128,59,115497.0,693.0,0.39853345,0,0,89537.0,0.25455391,Unemployed,18,Standard,Phoenix,On-time,Late,Late,Missed,Missed,Late,Medium Risk
+CUST0129,56,199402.0,777.0,0.6901076,2,1,96507.0,0.33287603,retired,1,Gold,Los Angeles,Late,Missed,On-time,Missed,Missed,Missed,Low Risk
+CUST0130,58,166836.0,781.0,0.58506581,5,0,76445.0,0.30278029,Self-employed,2,Gold,Chicago,On-time,On-time,Missed,Missed,Late,Missed,Low Risk
+CUST0131,45,187627.0,766.0,0.67541575,2,0,20052.0,0.29246204,Employed,10,Business,Los Angeles,On-time,On-time,On-time,On-time,Missed,Late,Low Risk
+CUST0132,24,73141.0,717.0,0.63471303,4,0,36913.0,0.37012923,Employed,5,Platinum,Houston,Late,Late,Missed,Late,Missed,On-time,Low Risk
+CUST0133,26,180983.0,427.0,0.84290541,3,0,77209.0,0.25214201,retired,13,Platinum,Los Angeles,Missed,Late,Missed,Late,Missed,Late,High Risk
+CUST0134,25,168772.0,388.0,0.28812289,0,1,94363.0,0.25694134,Self-employed,18,Standard,Phoenix,Missed,On-time,On-time,Missed,Missed,Missed,High Risk
+CUST0135,29,16252.0,441.0,0.57607171,4,0,96056.0,0.37976029,Employed,15,Student,Los Angeles,Late,On-time,Late,On-time,Missed,Late,High Risk
+CUST0136,51,118333.0,346.0,0.06523575,4,0,20081.0,0.20130747,Employed,6,Standard,Chicago,On-time,On-time,Missed,Missed,Missed,Late,High Risk
+CUST0137,50,192247.0,387.0,0.23660889,5,0,28730.0,0.21197798,Unemployed,7,Gold,Chicago,Missed,Missed,On-time,Missed,On-time,On-time,High Risk
+CUST0138,65,199294.0,505.0,0.48502932,0,0,85107.0,0.17396857,Employed,18,Gold,Los Angeles,Late,Late,Missed,Missed,On-time,On-time,High Risk
+CUST0139,72,138961.0,402.0,0.58364132,5,1,42556.0,0.38490109,Unemployed,19,Platinum,Chicago,Missed,On-time,On-time,Late,Late,On-time,High Risk
+CUST0140,40,129548.0,794.0,0.47963685,0,0,16693.0,0.2894763,Employed,15,Student,Chicago,On-time,On-time,On-time,Late,Late,On-time,Low Risk
+CUST0141,41,58088.0,567.0,0.38656152,5,0,10951.0,0.16863849,Self-employed,6,Business,Phoenix,On-time,Late,Missed,On-time,Missed,On-time,High Risk
+CUST0142,54,30485.0,617.0,0.42211643,2,0,76861.0,0.38538086,Employed,8,Student,Houston,Late,On-time,Missed,Late,Missed,Late,Medium Risk
+CUST0143,52,178165.0,823.0,0.7738882,3,0,19977.0,0.24444578,Unemployed,12,Gold,Phoenix,On-time,Late,On-time,Missed,On-time,Late,Low Risk
+CUST0144,61,77292.0,414.0,0.42319356,3,1,60348.0,0.21283219,Unemployed,0,Business,New York,On-time,Late,Missed,On-time,On-time,On-time,High Risk
+CUST0145,57,107658.0,694.0,0.84984832,0,0,3494.0,0.28043214,Unemployed,7,Student,Phoenix,On-time,Missed,On-time,Missed,Late,On-time,Medium Risk
+CUST0146,39,41790.0,681.0,0.65880342,1,0,17913.0,0.44787236,retired,3,Student,Los Angeles,Missed,Late,On-time,Late,Late,Missed,Medium Risk
+CUST0147,44,31364.0,757.0,0.59150747,6,0,10942.0,0.26050378,Employed,2,Business,Houston,Late,On-time,Late,Missed,Late,On-time,Low Risk
+CUST0148,52,129692.0,826.0,0.26128062,4,1,5539.0,0.35753389,Self-employed,2,Gold,Los Angeles,Missed,Late,Missed,Late,Late,Late,Low Risk
+CUST0149,18,15404.0,588.0,0.68704763,4,0,91432.0,0.372708,Employed,12,Student,New York,On-time,On-time,On-time,Late,On-time,On-time,High Risk
+CUST0150,52,32955.0,302.0,0.40124588,0,0,19796.0,0.34432733,Employed,7,Business,Houston,Late,On-time,On-time,Late,On-time,Late,High Risk
+CUST0151,54,53513.0,328.0,0.26111205,5,0,95276.0,0.42710717,Employed,6,Gold,Chicago,On-time,Late,Late,Missed,Late,Missed,High Risk
+CUST0152,64,189197.0,524.0,0.60256872,1,1,6118.0,0.2292884,Unemployed,0,Business,Phoenix,On-time,Missed,On-time,Late,On-time,Late,High Risk
+CUST0153,31,97986.0,326.0,0.22241079,2,0,34897.0,0.19566652,Unemployed,15,Business,Los Angeles,On-time,Late,Missed,On-time,Missed,Missed,High Risk
+CUST0154,20,107658.0,718.0,0.34755171,5,0,39006.0,0.19370333,Unemployed,5,Student,New York,On-time,Missed,Missed,Late,Late,Missed,Low Risk
+CUST0155,18,116570.0,823.0,0.49797682,5,0,36342.0,0.28555316,Employed,6,Gold,Chicago,Missed,Missed,Missed,Late,Late,Late,Low Risk
+CUST0156,22,119185.0,711.0,0.94368429,0,0,44454.0,0.20529533,Employed,11,Student,Phoenix,Late,Missed,On-time,Late,Missed,Missed,Low Risk
+CUST0157,43,136465.0,823.0,0.36261685,0,0,92381.0,0.31475409,Employed,8,Standard,Chicago,On-time,Late,Late,Late,Late,Missed,Low Risk
+CUST0158,72,21801.0,805.0,0.4083567,4,1,95267.0,0.30769884,retired,10,Standard,Phoenix,On-time,On-time,Late,Late,Missed,Missed,Low Risk
+CUST0159,31,15404.0,316.0,0.64646901,0,0,71791.0,0.40185733,Self-employed,9,Gold,Houston,Late,On-time,On-time,On-time,Missed,On-time,High Risk
+CUST0160,56,54081.0,566.0,0.25234086,0,0,43927.0,0.32911443,Employed,0,Business,Chicago,On-time,Late,Missed,On-time,Late,On-time,High Risk
+CUST0161,44,74494.0,319.0,0.58856128,0,0,48397.0,0.25838481,Employed,17,Student,Chicago,On-time,Late,Missed,On-time,On-time,Late,High Risk
+CUST0162,26,89740.0,385.0,0.74118536,4,0,96485.0,0.34108492,retired,3,Student,Chicago,Late,Missed,Missed,Late,On-time,Late,High Risk
+CUST0163,32,116570.0,402.0,0.43858102,2,0,26000.0,0.1969806,retired,4,Gold,Houston,Missed,Missed,On-time,Late,Late,Late,High Risk
+CUST0164,32,117795.0,670.0,0.70523086,2,1,14417.0,0.29618593,retired,8,Gold,New York,Missed,Missed,On-time,Missed,On-time,On-time,Medium Risk
+CUST0165,43,97844.0,391.0,0.55828999,6,0,45776.0,0.33194012,Unemployed,16,Standard,Phoenix,Missed,Late,Late,Missed,Missed,Late,High Risk
+CUST0166,59,100999.0,457.0,0.35386361,6,0,50989.0,0.31293176,Self-employed,2,Platinum,Chicago,Missed,Missed,Late,On-time,Late,Missed,High Risk
+CUST0167,30,21970.0,328.0,0.46043906,0,0,85107.0,0.34150651,Employed,15,Gold,Houston,On-time,On-time,Missed,Missed,Late,On-time,High Risk
+CUST0168,68,185883.0,604.0,0.42404853,6,0,13761.0,0.2355954,Employed,4,Platinum,New York,On-time,Late,Missed,Missed,On-time,Late,Medium Risk
+CUST0169,49,53513.0,339.0,0.48247235,4,0,26549.0,0.41520314,retired,15,Gold,Phoenix,On-time,Late,Missed,On-time,Missed,Late,High Risk
+CUST0170,56,150230.0,766.0,0.53054358,2,0,5539.0,0.4822169,Employed,2,Business,Houston,On-time,Missed,On-time,On-time,Late,On-time,Low Risk
+CUST0171,66,38959.0,310.0,0.61763999,5,1,67460.0,0.13973239,Self-employed,19,Business,Phoenix,Missed,Late,Late,Missed,Late,On-time,High Risk
+CUST0172,69,172504.0,677.0,0.60173365,2,0,98999.0,0.1784402,Self-employed,14,Standard,Chicago,Missed,On-time,On-time,Missed,On-time,Late,Medium Risk
+CUST0173,49,101188.0,818.0,0.05,2,0,74403.0,0.3043083,Employed,2,Standard,New York,On-time,On-time,Missed,On-time,On-time,Late,Low Risk
+CUST0174,21,47217.0,383.0,0.48053836,4,1,31316.0,0.2743449,Employed,19,Platinum,Houston,On-time,Late,On-time,Missed,Missed,Missed,High Risk
+CUST0175,47,72458.0,407.0,0.19811562,6,0,37445.0,0.48964124,Employed,13,Gold,New York,Late,Missed,Missed,Late,Late,Late,High Risk
+CUST0176,54,76476.0,788.0,0.44485455,5,0,69963.0,0.32197843,Self-employed,15,Student,Chicago,On-time,Missed,Late,Missed,Missed,Late,Low Risk
+CUST0177,40,159356.0,339.0,0.47524208,4,0,68636.0,0.43925453,Self-employed,16,Standard,New York,Late,On-time,Missed,On-time,Missed,Late,High Risk
+CUST0178,56,165580.0,447.0,0.69522967,0,0,45776.0,0.1,Self-employed,19,Student,New York,Late,Late,Late,Late,On-time,On-time,High Risk
+CUST0179,62,108610.0,446.0,0.49397691,3,0,11061.0,0.38141695,Employed,17,Student,Los Angeles,Late,Late,Missed,Late,On-time,Missed,High Risk
+CUST0180,32,182280.0,467.0,0.5518436,2,0,74433.0,0.22844832,retired,17,Gold,New York,Late,Late,On-time,Late,Missed,Missed,High Risk
+CUST0181,60,127816.0,638.0,0.65861128,3,0,50183.0,0.22684574,retired,13,Platinum,Phoenix,On-time,Missed,Late,Missed,On-time,Late,Medium Risk
+CUST0182,46,149415.0,605.0,0.74555045,4,0,30549.0,0.2751642,Employed,17,Gold,Houston,Late,Late,On-time,Missed,Missed,On-time,Medium Risk
+CUST0183,53,120616.0,469.0,0.47539722,4,0,69666.0,0.15754164,retired,14,Standard,Los Angeles,Late,Missed,Late,Missed,On-time,Missed,High Risk
+CUST0184,30,199943.0,429.0,0.51883589,4,0,10951.0,0.34427855,Unemployed,14,Student,Houston,Late,Late,Late,Missed,Late,Missed,High Risk
+CUST0185,49,178551.0,811.0,0.50200466,3,0,47721.0,0.3190715,Employed,5,Gold,Houston,On-time,Late,On-time,Missed,Late,Late,Low Risk
+CUST0186,24,68932.0,792.0,0.39148021,4,0,84521.0,0.32661923,Self-employed,14,Gold,Chicago,On-time,On-time,Missed,Late,Late,On-time,Low Risk
+CUST0187,68,23702.0,401.0,0.34617696,0,0,31198.0,0.3887031,retired,17,Gold,Chicago,Late,Late,Missed,On-time,On-time,On-time,High Risk
+CUST0188,39,107658.0,826.0,0.05,4,1,7796.0,0.45147821,Employed,3,Standard,Los Angeles,Missed,On-time,Late,On-time,On-time,Late,Low Risk
+CUST0189,45,67528.0,526.0,0.28466781,1,0,64950.0,0.2636289,retired,7,Platinum,Chicago,On-time,On-time,On-time,Late,Missed,Late,High Risk
+CUST0190,19,162851.0,523.0,0.14427383,6,0,44437.0,0.34773506,Employed,14,Gold,Chicago,Missed,On-time,On-time,Late,On-time,Late,High Risk
+CUST0191,59,183513.0,800.0,0.7510397,3,1,49016.0,0.32929882,Self-employed,2,Standard,Chicago,Missed,On-time,Late,Late,Late,On-time,Low Risk
+CUST0192,62,42192.0,301.0,0.5376832,1,0,45776.0,0.33776145,Employed,14,Student,Houston,Missed,Missed,Late,Missed,On-time,Late,High Risk
+CUST0193,74,32019.0,475.0,0.47481221,4,0,22835.0,0.33925977,Self-employed,12,Business,Los Angeles,On-time,On-time,On-time,On-time,Missed,Missed,High Risk
+CUST0194,70,67638.0,612.0,0.35650296,0,0,34897.0,0.45905033,Employed,8,Standard,Houston,Missed,Late,Missed,Missed,Missed,Missed,Medium Risk
+CUST0195,23,198401.0,820.0,0.50595585,2,1,42556.0,0.25403231,Employed,1,Business,Phoenix,Missed,Missed,Missed,Late,On-time,Late,Low Risk
+CUST0196,45,153429.0,836.0,0.33040402,5,0,45776.0,0.14742641,retired,7,Gold,Houston,Late,On-time,Missed,Late,Late,Missed,Low Risk
+CUST0197,45,141020.0,670.0,0.53480371,6,0,39259.0,0.23021262,retired,19,Gold,Phoenix,On-time,Late,On-time,Missed,Late,Missed,Medium Risk
+CUST0198,61,59238.0,847.0,0.5491468,5,1,22835.0,0.37572669,Unemployed,16,Standard,New York,On-time,Missed,Missed,On-time,On-time,On-time,Low Risk
+CUST0199,61,88847.0,751.0,0.32772326,4,0,72809.0,0.30233295,Employed,12,Business,New York,Missed,Late,Late,On-time,Missed,Missed,Low Risk
+CUST0200,37,69098.0,648.0,0.32390761,6,0,85014.0,0.25324007,retired,0,Gold,Phoenix,Late,Late,Missed,On-time,On-time,Late,Medium Risk
+CUST0201,47,62295.0,383.0,0.69243987,6,0,49016.0,0.19235027,Employed,1,Student,Phoenix,On-time,Late,Late,Late,Missed,On-time,High Risk
+CUST0202,28,164143.0,310.0,0.48942801,0,0,95376.0,0.32212861,Employed,14,Platinum,Houston,Missed,Missed,Missed,Missed,On-time,Missed,High Risk
+CUST0203,72,143778.0,352.0,0.34379591,6,0,10778.0,0.36445063,Employed,11,Platinum,Phoenix,Missed,On-time,Late,Late,Missed,Late,High Risk
+CUST0204,45,154487.0,725.0,0.42589874,3,0,95930.0,0.33058721,Employed,13,Gold,Los Angeles,Missed,Late,Late,Missed,Missed,Missed,Low Risk
+CUST0205,42,107658.0,836.0,0.29788118,1,0,27697.0,0.27466697,Unemployed,1,Business,New York,Late,Missed,On-time,Late,Late,On-time,Low Risk
+CUST0206,56,166456.0,522.0,0.48656328,1,1,33772.0,0.31466413,retired,17,Gold,New York,On-time,On-time,Missed,Late,Missed,On-time,High Risk
+CUST0207,50,36447.0,610.0,0.66632566,1,0,42637.0,0.3140843,Employed,6,Business,Phoenix,On-time,Missed,Missed,Late,Late,Late,Medium Risk
+CUST0208,18,165159.0,679.0,0.49446587,3,0,3081.0,0.31896969,Self-employed,5,Student,Chicago,Missed,Missed,On-time,On-time,Late,On-time,Medium Risk
+CUST0209,74,107658.0,709.0,0.97272669,5,0,45776.0,0.18156951,Employed,13,Business,Chicago,On-time,On-time,Missed,Missed,Missed,On-time,Low Risk
+CUST0210,44,40934.0,566.0,0.58427191,0,0,8828.0,0.31973264,Employed,7,Gold,Phoenix,On-time,On-time,On-time,Missed,Missed,Missed,High Risk
+CUST0211,74,58088.0,701.0,0.54599089,6,0,1217.0,0.25594035,Employed,1,Student,Los Angeles,Late,On-time,Missed,Missed,On-time,On-time,Low Risk
+CUST0212,69,149415.0,618.0,0.31833957,3,0,83604.0,0.40406186,retired,16,Standard,Chicago,Late,Late,Missed,On-time,On-time,Missed,Medium Risk
+CUST0213,30,84836.0,776.0,0.45229331,1,0,82909.0,0.31329186,Self-employed,4,Platinum,Phoenix,Late,On-time,Late,On-time,Missed,On-time,Low Risk
+CUST0214,58,97986.0,792.0,0.34419723,4,0,13761.0,0.38354792,Unemployed,13,Gold,Los Angeles,Missed,Late,On-time,On-time,Late,Missed,Low Risk
+CUST0215,20,166836.0,600.0,0.06687095,2,0,47695.0,0.26982186,Unemployed,19,Gold,Los Angeles,On-time,Missed,Late,On-time,On-time,On-time,Medium Risk
+CUST0216,56,191517.0,781.0,0.69485244,6,0,11564.0,0.27342862,Self-employed,2,Gold,Houston,Late,On-time,On-time,On-time,Late,Missed,Low Risk
+CUST0217,23,38289.0,682.0,0.39770989,3,0,43870.0,0.44942513,Employed,4,Student,Los Angeles,On-time,Missed,On-time,Missed,Missed,Missed,Medium Risk
+CUST0218,25,115497.0,617.0,0.34791999,3,0,92149.0,0.34363352,retired,15,Standard,Chicago,On-time,Late,Late,On-time,Missed,Missed,Medium Risk
+CUST0219,44,72108.0,339.0,0.54211401,0,0,23748.0,0.22854855,Employed,17,Business,Chicago,On-time,On-time,Late,Missed,On-time,Missed,High Risk
+CUST0220,26,54298.0,836.0,0.60249991,0,0,15424.0,0.38969744,Self-employed,16,Standard,Phoenix,On-time,Missed,Late,Missed,Missed,Missed,Low Risk
+CUST0221,54,187312.0,825.0,0.43584503,3,0,21613.0,0.24666953,Employed,10,Student,Phoenix,Late,Missed,On-time,Late,Missed,Late,Low Risk
+CUST0222,50,146456.0,768.0,0.49947967,1,1,41743.0,0.32256981,Employed,16,Gold,Los Angeles,Late,Late,Missed,Missed,On-time,Late,Low Risk
+CUST0223,68,52131.0,565.0,0.64923748,2,0,24851.0,0.48366746,Unemployed,15,Platinum,New York,Missed,On-time,Late,On-time,Late,Late,High Risk
+CUST0224,59,88963.0,572.0,0.42796128,6,0,41958.0,0.15687176,Self-employed,1,Gold,Houston,On-time,Missed,On-time,Late,Missed,On-time,High Risk
+CUST0225,61,107658.0,535.0,0.56046675,0,0,98062.0,0.28242181,Unemployed,3,Business,New York,Late,On-time,On-time,Late,Late,Missed,High Risk
+CUST0226,41,180983.0,776.0,0.16815108,6,0,14756.0,0.34082716,Employed,6,Platinum,Los Angeles,Missed,On-time,On-time,Late,Late,Late,Low Risk
+CUST0227,32,20569.0,823.0,0.2517362,1,0,11061.0,0.37646983,Unemployed,1,Gold,Los Angeles,Late,Late,Missed,Missed,On-time,Missed,Low Risk
+CUST0228,71,150683.0,820.0,0.62110796,6,0,11308.0,0.17587661,Self-employed,5,Platinum,New York,Missed,Missed,Missed,On-time,Missed,Late,Low Risk
+CUST0229,49,107658.0,753.0,0.24128827,4,0,62010.0,0.14642097,Employed,16,Standard,Houston,Late,Late,On-time,Late,Missed,Missed,Low Risk
+CUST0230,49,191615.0,659.0,0.54682751,0,1,73327.0,0.40907494,Employed,6,Student,New York,Missed,Missed,On-time,Late,Missed,On-time,Medium Risk
+CUST0231,41,165580.0,629.0,0.47060024,1,0,96167.0,0.22795851,Self-employed,4,Gold,Phoenix,Late,On-time,Missed,Late,Late,On-time,Medium Risk
+CUST0232,58,70284.0,696.0,0.42710655,1,1,2882.0,0.22377175,Employed,4,Business,Chicago,On-time,On-time,Late,Late,On-time,Late,Medium Risk
+CUST0233,69,127816.0,781.0,0.33430745,2,0,32588.0,0.45502497,retired,19,Standard,Phoenix,Late,On-time,Late,Late,Missed,Missed,Low Risk
+CUST0234,66,85390.0,617.0,0.681868,2,0,11061.0,0.30697023,Self-employed,15,Gold,Chicago,Late,On-time,On-time,Missed,Missed,Missed,Medium Risk
+CUST0235,66,74101.0,561.0,0.84597823,4,0,42715.0,0.30762382,Employed,18,Standard,Los Angeles,Missed,Late,Missed,Missed,Missed,Missed,High Risk
+CUST0236,69,127816.0,345.0,0.56003843,1,0,2926.0,0.28202006,retired,8,Business,Houston,Late,Late,On-time,Missed,Late,Missed,High Risk
+CUST0237,29,178273.0,363.0,0.56449814,5,0,98999.0,0.17760179,Self-employed,4,Gold,New York,On-time,Missed,Missed,On-time,Missed,Missed,High Risk
+CUST0238,56,61540.0,731.0,0.36353387,1,1,75777.0,0.3675697,Employed,7,Business,Houston,On-time,Missed,On-time,Missed,On-time,On-time,Low Risk
+CUST0239,19,170576.0,729.0,0.26078055,2,0,29561.0,0.34094505,Employed,8,Platinum,New York,On-time,Late,On-time,Missed,Missed,Late,Low Risk
+CUST0240,20,191615.0,332.0,0.49205222,5,0,44439.0,0.31686913,Employed,4,Business,Phoenix,On-time,On-time,Missed,On-time,Late,On-time,High Risk
+CUST0241,66,138961.0,563.0,0.30525007,0,0,33772.0,0.2883677,Unemployed,9,Platinum,Phoenix,On-time,Late,Missed,Late,Missed,Missed,High Risk
+CUST0242,54,114657.0,522.0,0.14547797,0,0,31481.0,0.27076804,retired,1,Gold,New York,Late,Missed,Late,On-time,Missed,Late,High Risk
+CUST0243,66,76813.0,749.0,0.66068916,6,0,29584.0,0.39124834,Employed,8,Platinum,Houston,On-time,On-time,Late,Late,On-time,Late,Low Risk
+CUST0244,73,48307.0,319.0,0.67043336,3,0,45776.0,0.28587069,Employed,10,Gold,New York,Late,On-time,Late,Late,Missed,Late,High Risk
+CUST0245,34,193677.0,380.0,0.32823225,2,0,83604.0,0.2935939,Unemployed,3,Gold,Los Angeles,Late,On-time,Missed,On-time,Missed,Missed,High Risk
+CUST0246,66,186334.0,521.0,0.54879286,3,0,20052.0,0.35298932,Employed,1,Student,Phoenix,Missed,Late,Missed,Missed,On-time,Late,High Risk
+CUST0247,19,74163.0,623.0,0.70039045,5,0,15424.0,0.32079609,Employed,5,Gold,Los Angeles,Missed,Late,Missed,Late,Late,On-time,Medium Risk
+CUST0248,19,102235.0,412.0,0.54100534,2,1,26649.0,0.46422761,Self-employed,13,Platinum,Phoenix,On-time,Late,On-time,On-time,On-time,Late,High Risk
+CUST0249,45,27763.0,655.0,0.26136907,4,0,52425.0,0.12386332,Employed,0,Student,Phoenix,On-time,On-time,Late,Late,Missed,Late,Medium Risk
+CUST0250,71,39285.0,818.0,0.45342132,1,0,99620.0,0.32999074,retired,17,Student,Chicago,Missed,On-time,Missed,Missed,On-time,On-time,Low Risk
+CUST0251,40,66991.0,337.0,0.76536188,4,0,23431.0,0.22943942,Employed,6,Gold,Los Angeles,Missed,Missed,On-time,Late,Late,Missed,High Risk
+CUST0252,54,185883.0,663.0,0.54940533,5,1,95074.0,0.20579135,Employed,0,Business,Los Angeles,Missed,On-time,Missed,Late,On-time,Late,Medium Risk
+CUST0253,49,119185.0,635.0,0.60782642,2,0,31674.0,0.25429358,Self-employed,0,Business,Chicago,Missed,Missed,Late,Missed,Late,On-time,Medium Risk
+CUST0254,50,98042.0,847.0,0.56832584,5,1,90739.0,0.30546794,Employed,0,Student,Houston,On-time,Missed,Late,Missed,Missed,On-time,Low Risk
+CUST0255,18,116042.0,544.0,0.32889773,1,0,30509.0,0.30990691,Unemployed,3,Gold,Los Angeles,Missed,Late,On-time,On-time,Missed,Missed,High Risk
+CUST0256,36,95219.0,535.0,0.37583096,0,0,41594.0,0.14826938,Self-employed,3,Business,New York,On-time,Missed,Missed,On-time,On-time,Late,High Risk
+CUST0257,19,155734.0,524.0,0.56777303,0,0,3142.0,0.24589162,Unemployed,17,Gold,Chicago,On-time,On-time,On-time,On-time,Late,Missed,High Risk
+CUST0258,70,116042.0,608.0,0.66337436,5,1,63443.0,0.32812216,Self-employed,10,Gold,Los Angeles,Late,On-time,Missed,Late,Missed,On-time,Medium Risk
+CUST0259,61,109456.0,354.0,0.71998099,3,0,8526.0,0.21230696,Employed,0,Student,Houston,Late,Missed,On-time,Missed,On-time,Missed,High Risk
+CUST0260,43,70284.0,405.0,0.32837889,2,0,10778.0,0.18852161,Unemployed,9,Student,Los Angeles,Late,Missed,Missed,On-time,Missed,On-time,High Risk
+CUST0261,49,61540.0,777.0,0.58662411,2,0,15171.0,0.1,Unemployed,8,Standard,Phoenix,On-time,Missed,Late,On-time,On-time,Late,Low Risk
+CUST0262,23,93752.0,350.0,0.73740882,0,0,11942.0,0.23368066,Unemployed,3,Business,New York,On-time,Missed,On-time,Late,Missed,Late,High Risk
+CUST0263,49,42350.0,341.0,0.30258365,6,0,83022.0,0.18503708,Self-employed,5,Business,Chicago,Late,Missed,Missed,Late,Missed,Missed,High Risk
+CUST0264,72,97750.0,414.0,0.79734943,4,0,72332.0,0.20160671,Employed,15,Business,Phoenix,Late,Missed,Late,Missed,On-time,Missed,High Risk
+CUST0265,21,142016.0,445.0,0.82778817,6,1,65548.0,0.27281797,Employed,1,Platinum,Houston,Late,On-time,Missed,Late,Late,On-time,High Risk
+CUST0266,72,16062.0,584.0,1.02501727,1,0,92285.0,0.24001711,Unemployed,17,Gold,Phoenix,Missed,Late,Missed,Missed,On-time,Late,High Risk
+CUST0267,28,75692.0,534.0,0.54618669,4,0,48397.0,0.18337621,retired,9,Student,Phoenix,Missed,Missed,Late,Late,Missed,Late,High Risk
+CUST0268,73,158087.0,669.0,0.54728494,4,0,68998.0,0.1,Employed,16,Business,Houston,Late,Late,Missed,On-time,Missed,Late,Medium Risk
+CUST0269,34,53765.0,736.0,0.66539888,5,0,52413.0,0.33023113,retired,12,Standard,Phoenix,Missed,Missed,On-time,On-time,Missed,Late,Low Risk
+CUST0270,55,198062.0,766.0,0.65956054,0,0,50989.0,0.37528272,Employed,17,Business,Chicago,Missed,Missed,On-time,Missed,Late,Late,Low Risk
+CUST0271,41,38049.0,648.0,0.72527337,6,0,44016.0,0.2603255,Employed,12,Gold,Los Angeles,Late,Missed,Late,On-time,Missed,Missed,Medium Risk
+CUST0272,22,166222.0,762.0,0.65680664,6,0,29416.0,0.27342243,Unemployed,16,Gold,Phoenix,Late,Missed,Missed,Late,Late,Late,Low Risk
+CUST0273,69,107658.0,423.0,0.47878762,0,1,45776.0,0.30028105,Unemployed,4,Student,Chicago,Missed,Late,Missed,Late,Missed,Missed,High Risk
+CUST0274,51,193031.0,670.0,0.74439942,6,1,80150.0,0.45787836,Self-employed,10,Platinum,Los Angeles,On-time,On-time,Missed,Missed,Late,Missed,Medium Risk
+CUST0275,23,189358.0,823.0,0.28574917,0,0,2687.0,0.14322922,Employed,6,Student,Los Angeles,Late,On-time,On-time,Late,Late,Late,Low Risk
+CUST0276,39,101188.0,694.0,0.50117047,5,1,23685.0,0.25855103,Employed,9,Business,Phoenix,Late,Late,On-time,Late,On-time,Missed,Medium Risk
+CUST0277,28,107658.0,421.0,0.81274712,3,0,77719.0,0.1278027,Unemployed,16,Standard,Chicago,On-time,Missed,Missed,Late,Missed,On-time,High Risk
+CUST0278,65,54749.0,407.0,0.2499507,4,0,44439.0,0.33623185,Employed,14,Student,Phoenix,Missed,Missed,On-time,On-time,On-time,Late,High Risk
+CUST0279,33,107658.0,418.0,0.36450487,5,0,37905.0,0.28560416,Unemployed,17,Platinum,Houston,Missed,On-time,Late,Missed,Missed,On-time,High Risk
+CUST0280,50,65990.0,622.0,0.63434946,2,0,99005.0,0.32029921,Employed,18,Student,Los Angeles,Missed,Missed,Missed,Missed,Late,Missed,Medium Risk
+CUST0281,26,42350.0,825.0,0.5787824,1,0,46813.0,0.31531226,Employed,1,Gold,Phoenix,Late,Late,Late,Missed,Missed,Late,Low Risk
+CUST0282,23,42350.0,823.0,0.32499492,3,1,45776.0,0.39907083,Unemployed,3,Business,Los Angeles,On-time,Missed,Missed,Late,Late,Missed,Low Risk
+CUST0283,33,116570.0,452.0,0.4167612,2,0,50989.0,0.3538133,Employed,2,Business,Chicago,Missed,On-time,Missed,On-time,Late,Missed,High Risk
+CUST0284,46,159572.0,724.0,0.26384359,4,1,74433.0,0.3830508,Employed,6,Business,New York,On-time,On-time,On-time,On-time,Late,Missed,Low Risk
+CUST0285,20,116570.0,739.0,0.696097,6,0,52331.0,0.19344653,retired,17,Business,Phoenix,Late,Late,On-time,Late,Late,Missed,Low Risk
+CUST0286,37,190333.0,700.0,0.44882373,0,0,41958.0,0.41931709,Employed,9,Business,Phoenix,Late,Missed,On-time,On-time,Late,On-time,Low Risk
+CUST0287,53,32955.0,482.0,0.85843118,4,1,45089.0,0.22776373,Employed,6,Business,Los Angeles,Missed,Missed,Late,Late,Late,Missed,High Risk
+CUST0288,36,141131.0,385.0,0.51622005,5,0,63375.0,0.23351305,Employed,7,Standard,Chicago,On-time,Missed,Late,On-time,On-time,On-time,High Risk
+CUST0289,43,68682.0,579.0,0.45605194,1,0,86965.0,0.32708426,retired,5,Platinum,Houston,Missed,On-time,Late,Late,On-time,Missed,High Risk
+CUST0290,20,16062.0,658.0,0.43663565,5,0,67673.0,0.33019183,Self-employed,0,Business,Chicago,Late,On-time,On-time,Missed,Late,On-time,Medium Risk
+CUST0291,36,107658.0,836.0,0.45116003,3,0,70406.0,0.19281432,Employed,3,Platinum,Phoenix,Late,Late,Late,Late,Late,Late,Low Risk
+CUST0292,37,155734.0,315.0,0.52216422,3,0,84521.0,0.28267207,retired,13,Business,Houston,Missed,Late,Missed,On-time,Missed,Missed,High Risk
+CUST0293,49,38061.0,316.0,1.00248152,1,0,95267.0,0.44882353,Employed,16,Student,Chicago,Late,Late,Late,Late,Missed,Missed,High Risk
+CUST0294,24,107658.0,436.0,0.43222807,2,0,45595.0,0.15316634,Employed,19,Business,New York,Late,Late,On-time,Missed,On-time,Missed,High Risk
+CUST0295,69,43251.0,515.0,0.43872931,2,1,52331.0,0.44852192,Employed,17,Gold,Los Angeles,Missed,Missed,On-time,Late,Late,On-time,High Risk
+CUST0296,58,90353.0,658.0,0.51311877,3,0,82714.0,0.27583016,Employed,10,Standard,Chicago,Missed,Missed,Late,Missed,Late,Missed,Medium Risk
+CUST0297,50,81234.0,310.0,0.7180549,3,0,79552.0,0.1,Self-employed,13,Student,Chicago,On-time,On-time,On-time,On-time,Missed,On-time,High Risk
+CUST0298,57,19835.0,793.0,0.21580309,6,0,41653.0,0.16332683,Unemployed,8,Student,New York,Late,On-time,Late,On-time,Missed,Missed,Low Risk
+CUST0299,56,107658.0,673.0,0.59101855,0,1,89660.0,0.20365225,retired,14,Gold,Phoenix,Late,Missed,On-time,Late,Missed,On-time,Medium Risk
+CUST0300,35,107658.0,321.0,0.33651497,6,0,62342.0,0.23760707,Employed,11,Business,Los Angeles,Missed,Late,Late,Late,Missed,On-time,High Risk
+CUST0301,57,159188.0,415.0,0.61065454,6,0,52259.0,0.28952867,Employed,9,Standard,Chicago,Missed,Late,Late,Missed,On-time,Late,High Risk
+CUST0302,18,70479.0,834.0,0.40124801,2,0,82789.0,0.1,Self-employed,18,Student,Houston,Missed,Late,Late,Late,Missed,Late,Low Risk
+CUST0303,28,119573.0,700.0,0.05,1,0,52217.0,0.31868044,Employed,18,Standard,Chicago,Missed,Late,Late,Missed,On-time,Missed,Low Risk
+CUST0304,45,81234.0,584.0,0.57391552,2,0,9859.0,0.19449095,Employed,5,Student,Los Angeles,Late,Late,Missed,Missed,Missed,Late,High Risk
+CUST0305,74,149415.0,591.0,0.57222895,0,0,52217.0,0.43905226,Employed,19,Business,Chicago,Late,Missed,On-time,On-time,On-time,Late,High Risk
+CUST0306,42,136465.0,595.0,0.38418394,5,0,75316.0,0.27298233,Employed,5,Student,New York,Late,Late,Late,On-time,Missed,On-time,High Risk
+CUST0307,67,53494.0,591.0,0.37233123,3,0,12176.0,0.39428462,Self-employed,7,Student,Chicago,On-time,On-time,Late,Missed,Late,On-time,High Risk
+CUST0308,40,107658.0,307.0,0.23772546,3,0,71588.0,0.4110349,retired,0,Platinum,Chicago,Missed,Late,On-time,Missed,Missed,Missed,High Risk
+CUST0309,48,70479.0,385.0,0.65461999,0,1,99005.0,0.40832732,retired,16,Business,Houston,Missed,Late,On-time,Late,Late,On-time,High Risk
+CUST0310,47,90697.0,682.0,0.67644316,6,1,46720.0,0.24335933,Employed,16,Gold,New York,Late,Missed,Missed,Late,On-time,Late,Medium Risk
+CUST0311,59,19835.0,374.0,0.32418982,1,0,82909.0,0.24207998,Employed,14,Gold,New York,Late,Late,On-time,Missed,Late,On-time,High Risk
+CUST0312,52,176426.0,320.0,0.39201311,3,1,31674.0,0.27750267,Employed,6,Business,Chicago,Missed,Late,Missed,Missed,Late,Missed,High Risk
+CUST0313,24,194208.0,321.0,0.48734218,4,0,62253.0,0.36362374,Unemployed,18,Gold,Houston,Missed,On-time,On-time,On-time,Late,Late,High Risk
+CUST0314,33,181267.0,494.0,0.95417306,6,0,15938.0,0.24893047,retired,2,Business,Chicago,On-time,Missed,Late,On-time,Late,On-time,High Risk
+CUST0315,43,77292.0,316.0,0.60902435,3,0,612.0,0.28807375,Employed,10,Gold,Chicago,Late,Late,Missed,Missed,Late,Late,High Risk
+CUST0316,65,32019.0,419.0,0.3113169,4,0,13355.0,0.32735938,Unemployed,19,Platinum,Los Angeles,Late,On-time,Late,On-time,On-time,On-time,High Risk
+CUST0317,74,102235.0,557.0,0.56075606,0,0,10778.0,0.20951081,Employed,18,Gold,Los Angeles,On-time,On-time,Late,Missed,Missed,On-time,High Risk
+CUST0318,69,120891.0,749.0,0.22466169,0,1,66118.0,0.20318917,Self-employed,8,Student,Houston,On-time,Late,On-time,On-time,Missed,Late,Low Risk
+CUST0319,66,33017.0,625.0,0.64359806,6,0,30443.0,0.28417361,retired,9,Business,Phoenix,Missed,Missed,Missed,Late,On-time,On-time,Medium Risk
+CUST0320,19,53765.0,446.0,0.83510948,3,1,86846.0,0.29741788,Employed,1,Standard,Los Angeles,Late,Missed,On-time,On-time,Missed,On-time,High Risk
+CUST0321,18,53513.0,391.0,0.83595834,2,0,82382.0,0.34338855,Unemployed,0,Standard,Phoenix,Missed,On-time,Late,Missed,Missed,Late,High Risk
+CUST0322,65,184160.0,316.0,0.6469787,4,0,95303.0,0.36718866,retired,15,Business,New York,Late,On-time,On-time,Late,Late,On-time,High Risk
+CUST0323,29,70393.0,715.0,0.38331753,1,0,87110.0,0.19009372,Employed,17,Platinum,Los Angeles,Missed,On-time,Missed,Missed,Missed,On-time,Low Risk
+CUST0324,22,193352.0,471.0,0.23981965,3,0,80430.0,0.21879151,Self-employed,16,Gold,Los Angeles,On-time,On-time,On-time,On-time,Missed,On-time,High Risk
+CUST0325,54,137402.0,358.0,0.21995899,1,0,32615.0,0.20292477,Unemployed,5,Platinum,Houston,Missed,On-time,Missed,Late,On-time,Late,High Risk
+CUST0326,49,18709.0,534.0,0.05,3,0,62561.0,0.44124474,Employed,13,Standard,Phoenix,On-time,Missed,On-time,Missed,Missed,Missed,High Risk
+CUST0327,72,153311.0,696.0,0.63877115,2,0,3081.0,0.28797294,Employed,14,Business,Los Angeles,Late,Late,Missed,On-time,Missed,Late,Medium Risk
+CUST0328,26,106267.0,471.0,0.4794329,2,0,43927.0,0.30161293,Employed,13,Business,Los Angeles,Missed,Missed,Missed,Late,Missed,Missed,High Risk
+CUST0329,58,179506.0,461.0,0.68184323,6,0,32615.0,0.30577744,Unemployed,2,Platinum,Houston,On-time,Missed,Late,Missed,On-time,Late,High Risk
+CUST0330,52,26174.0,556.0,0.7856063,6,0,92183.0,0.228433,Unemployed,18,Platinum,Houston,Late,On-time,On-time,Late,On-time,On-time,High Risk
+CUST0331,36,43251.0,644.0,0.51998111,2,0,39259.0,0.45642695,Employed,11,Gold,Phoenix,On-time,Missed,Missed,On-time,Missed,Late,Medium Risk
+CUST0332,65,81234.0,326.0,0.52919232,5,0,17023.0,0.34110267,Employed,1,Student,New York,On-time,Late,Late,Late,Missed,On-time,High Risk
+CUST0333,33,85640.0,522.0,0.40713593,2,0,80150.0,0.30395905,Employed,2,Student,New York,Missed,Late,Late,Missed,On-time,Late,High Risk
+CUST0334,20,67638.0,498.0,0.43078312,0,0,27446.0,0.18947436,Employed,17,Gold,Chicago,Missed,Late,On-time,On-time,On-time,Missed,High Risk
+CUST0335,37,81234.0,339.0,0.64569398,0,1,91557.0,0.18380675,Employed,0,Student,Los Angeles,On-time,On-time,Late,On-time,Missed,Late,High Risk
+CUST0336,41,159356.0,658.0,0.46512499,5,0,44449.0,0.26910925,retired,19,Standard,Phoenix,Missed,Missed,Late,Missed,Missed,Late,Medium Risk
+CUST0337,71,150230.0,627.0,0.43619847,4,1,31316.0,0.23000082,Employed,5,Student,Los Angeles,On-time,Late,On-time,On-time,On-time,Late,Medium Risk
+CUST0338,73,120570.0,820.0,0.49633663,1,0,61186.0,0.19325557,Self-employed,4,Gold,Phoenix,On-time,Missed,Late,Late,On-time,Missed,Low Risk
+CUST0339,50,117795.0,591.0,0.67726604,3,1,51016.0,0.2629042,Unemployed,0,Student,Phoenix,Late,Missed,Missed,Late,Missed,Late,High Risk
+CUST0340,41,62295.0,715.0,0.36146769,3,1,86488.0,0.2783572,Self-employed,18,Business,Phoenix,Late,Late,On-time,Missed,Late,Missed,Low Risk
+CUST0341,69,70479.0,361.0,0.4866943,5,0,11308.0,0.31417854,retired,0,Platinum,Los Angeles,On-time,Late,Late,Missed,Late,Missed,High Risk
+CUST0342,28,166836.0,495.0,0.54905557,0,0,62253.0,0.24960805,retired,15,Standard,Houston,Missed,Missed,On-time,Late,Late,Missed,High Risk
+CUST0343,66,18267.0,541.0,0.73204438,6,0,45776.0,0.19923993,Employed,11,Business,Los Angeles,Late,On-time,Missed,Late,Missed,On-time,High Risk
+CUST0344,25,118333.0,486.0,0.45214065,3,0,72809.0,0.20270791,Employed,7,Business,Phoenix,On-time,On-time,On-time,On-time,Missed,Late,High Risk
+CUST0345,53,119573.0,465.0,0.35643532,0,0,89660.0,0.42129727,Employed,15,Gold,Chicago,On-time,Missed,On-time,On-time,On-time,Late,High Risk
+CUST0346,55,136790.0,655.0,0.40312781,4,0,42551.0,0.17482423,Employed,0,Platinum,New York,On-time,On-time,On-time,Late,Missed,Missed,Medium Risk
+CUST0347,57,117023.0,700.0,0.71061149,1,0,89537.0,0.33631823,Employed,3,Platinum,Phoenix,On-time,Late,Missed,Missed,Missed,Missed,Low Risk
+CUST0348,37,112007.0,416.0,0.90666106,4,0,56061.0,0.35195463,retired,9,Standard,Chicago,Late,On-time,Late,On-time,Late,On-time,High Risk
+CUST0349,52,99665.0,789.0,0.23724844,5,0,76567.0,0.28787245,Self-employed,10,Gold,Houston,Missed,On-time,Missed,Missed,On-time,On-time,Low Risk
+CUST0350,65,38289.0,493.0,0.28093968,2,0,79013.0,0.47678291,Self-employed,16,Standard,Phoenix,On-time,Missed,Late,Late,On-time,Late,High Risk
+CUST0351,42,167424.0,341.0,0.46624064,2,1,52259.0,0.3501719,Self-employed,6,Student,Chicago,Missed,On-time,Late,On-time,Late,Missed,High Risk
+CUST0352,52,98613.0,820.0,0.52219122,2,0,2200.0,0.48429031,Self-employed,11,Business,Phoenix,Missed,Late,Late,Late,Late,Missed,Low Risk
+CUST0353,42,176426.0,736.0,0.65739391,4,0,47695.0,0.2348936,Employed,6,Standard,Los Angeles,Missed,Missed,Late,Late,On-time,Missed,Low Risk
+CUST0354,46,33017.0,622.0,0.3217734,3,0,86828.0,0.23660546,Self-employed,11,Business,Chicago,On-time,Missed,On-time,Missed,Missed,Late,Medium Risk
+CUST0355,35,52744.0,700.0,0.28737819,1,0,24623.0,0.35275372,Employed,14,Gold,Los Angeles,Missed,On-time,Missed,On-time,On-time,Late,Low Risk
+CUST0356,63,149415.0,385.0,0.52761743,2,1,4265.0,0.27385344,Employed,1,Student,Los Angeles,On-time,On-time,Missed,Late,Missed,Late,High Risk
+CUST0357,35,32955.0,359.0,0.44831986,5,1,77348.0,0.46856654,Self-employed,13,Gold,Chicago,Missed,On-time,Missed,On-time,Late,Missed,High Risk
+CUST0358,19,36677.0,611.0,0.6853442,5,1,11251.0,0.33417004,Employed,12,Student,New York,Missed,On-time,Late,On-time,Late,On-time,Medium Risk
+CUST0359,71,198062.0,538.0,0.59747196,2,0,25807.0,0.19554258,Unemployed,3,Student,Chicago,On-time,On-time,Missed,Missed,On-time,Missed,High Risk
+CUST0360,52,137402.0,617.0,0.61107587,2,0,78035.0,0.12631836,Unemployed,13,Business,New York,Missed,On-time,On-time,Missed,Late,Late,Medium Risk
+CUST0361,33,38524.0,311.0,0.47910373,1,0,68998.0,0.29217614,Unemployed,13,Gold,Phoenix,On-time,Missed,Late,On-time,On-time,Missed,High Risk
+CUST0362,58,180421.0,679.0,0.97111605,2,0,53553.0,0.29108769,Employed,15,Gold,Phoenix,Late,Missed,Late,On-time,On-time,Late,Medium Risk
+CUST0363,53,107193.0,316.0,0.3324504,1,1,86447.0,0.33137659,Self-employed,6,Standard,Chicago,Missed,Missed,Missed,Missed,Late,Missed,High Risk
+CUST0364,50,21949.0,682.0,0.62216197,5,0,31449.0,0.42106906,retired,18,Gold,Phoenix,Late,On-time,On-time,Late,Missed,Late,Medium Risk
+CUST0365,21,34870.0,622.0,0.246062,2,0,13761.0,0.40791133,retired,1,Standard,Houston,Missed,On-time,Late,Late,On-time,Late,Medium Risk
+CUST0366,50,59811.0,475.0,0.28530646,4,0,23125.0,0.2421099,retired,9,Platinum,Los Angeles,Missed,On-time,Late,Missed,Missed,On-time,High Risk
+CUST0367,31,42350.0,389.0,0.37853088,6,0,50310.0,0.17061806,Employed,17,Platinum,Los Angeles,Missed,On-time,On-time,Missed,Late,Late,High Risk
+CUST0368,38,118081.0,523.0,0.82586467,4,0,74288.0,0.17658789,Employed,16,Platinum,New York,Late,Missed,Late,Late,On-time,Missed,High Risk
+CUST0369,65,28807.0,728.0,0.55277889,5,0,24670.0,0.22631983,Employed,4,Gold,Phoenix,Late,On-time,Missed,On-time,On-time,On-time,Low Risk
+CUST0370,37,107658.0,459.0,0.38190439,1,0,62561.0,0.26332685,Employed,11,Gold,New York,On-time,Missed,On-time,Late,Late,Missed,High Risk
+CUST0371,73,107658.0,384.0,0.57488727,4,0,91970.0,0.33050621,Unemployed,5,Standard,Los Angeles,Late,Late,Late,Missed,Missed,Missed,High Risk
+CUST0372,25,90353.0,643.0,0.50702958,1,0,88423.0,0.21990324,Unemployed,8,Student,Los Angeles,Missed,Late,Missed,On-time,Missed,Late,Medium Risk
+CUST0373,24,42350.0,664.0,0.40160533,4,0,11251.0,0.3280392,retired,19,Standard,Phoenix,Late,On-time,On-time,Late,Missed,Late,Medium Risk
+CUST0374,20,76813.0,693.0,0.22067423,4,0,85678.0,0.33620402,retired,0,Platinum,Houston,On-time,On-time,On-time,Missed,Late,Late,Medium Risk
+CUST0375,34,101900.0,648.0,0.7877085,1,1,48942.0,0.31433439,Unemployed,14,Standard,Houston,Missed,Missed,Missed,Missed,On-time,Missed,Medium Risk
+CUST0376,50,107658.0,773.0,0.54196363,3,0,7468.0,0.1871377,Self-employed,5,Student,Phoenix,Missed,Missed,Late,On-time,Missed,Late,Low Risk
+CUST0377,65,107658.0,781.0,0.93474768,4,0,26000.0,0.34678267,Employed,18,Gold,Phoenix,On-time,Late,On-time,Late,On-time,On-time,Low Risk
+CUST0378,29,68932.0,535.0,0.68806432,2,0,82909.0,0.50812696,Employed,17,Standard,New York,Late,Late,On-time,Missed,On-time,Late,High Risk
+CUST0379,68,107658.0,586.0,0.61026395,6,0,27490.0,0.32458968,Employed,5,Platinum,Phoenix,Missed,Missed,Missed,Late,On-time,Late,High Risk
+CUST0380,39,150230.0,742.0,0.41295913,5,1,33472.0,0.1,Employed,12,Platinum,Houston,Late,Late,On-time,Missed,Missed,Late,Low Risk
+CUST0381,72,100999.0,823.0,0.28093089,3,0,13355.0,0.42408796,Unemployed,0,Gold,Phoenix,Late,On-time,Late,Missed,Late,On-time,Low Risk
+CUST0382,39,88963.0,310.0,0.4564538,1,0,6118.0,0.22972522,Employed,12,Standard,New York,Missed,On-time,On-time,Late,Late,On-time,High Risk
+CUST0383,63,120616.0,345.0,0.27514148,3,0,98999.0,0.52657127,Unemployed,6,Student,New York,Late,Late,Missed,Missed,Late,Missed,High Risk
+CUST0384,47,61540.0,414.0,0.63003808,0,0,37658.0,0.31163635,Employed,14,Gold,New York,On-time,Missed,Missed,Late,On-time,Missed,High Risk
+CUST0385,55,53756.0,611.0,0.8265305,0,0,94309.0,0.13152993,Unemployed,11,Standard,New York,Missed,Late,Late,Missed,On-time,Missed,Medium Risk
+CUST0386,55,109297.0,806.0,0.44781755,4,0,33354.0,0.1,Employed,0,Business,Chicago,Missed,Missed,On-time,Late,Late,On-time,Low Risk
+CUST0387,62,107658.0,383.0,0.68889819,4,0,48942.0,0.45397408,Employed,14,Platinum,Phoenix,Late,Missed,Late,Missed,Missed,On-time,High Risk
+CUST0388,68,53304.0,469.0,0.36215419,2,0,31674.0,0.4105905,retired,3,Student,Los Angeles,Missed,Late,On-time,Late,On-time,Missed,High Risk
+CUST0389,71,173427.0,550.0,0.43950663,6,0,3081.0,0.52260189,Employed,12,Student,Phoenix,Missed,On-time,Missed,Late,Missed,Missed,High Risk
+CUST0390,25,140917.0,725.0,0.3370072,5,1,16454.0,0.30109245,Employed,4,Student,Chicago,On-time,Missed,Late,Missed,Missed,Missed,Low Risk
+CUST0391,44,96317.0,685.0,0.07337339,3,0,63375.0,0.29434701,Self-employed,1,Platinum,New York,Late,Late,Missed,Missed,On-time,Missed,Medium Risk
+CUST0392,44,93832.0,459.0,0.49269333,0,0,11587.0,0.26172812,Unemployed,0,Standard,Chicago,Late,On-time,Late,Late,Late,Missed,High Risk
+CUST0393,51,31896.0,834.0,0.52569035,4,0,49798.0,0.23417098,Self-employed,15,Gold,Houston,Late,Missed,On-time,On-time,Missed,Late,Low Risk
+CUST0394,38,107658.0,622.0,0.7131722,5,0,44454.0,0.26075705,Unemployed,5,Standard,Houston,On-time,Missed,Late,On-time,Missed,On-time,Medium Risk
+CUST0395,47,70284.0,528.0,0.65908765,3,0,30575.0,0.32174633,retired,15,Gold,Phoenix,On-time,Late,On-time,On-time,Missed,Missed,High Risk
+CUST0396,50,72043.0,308.0,0.66179058,4,0,45776.0,0.21560992,Employed,13,Student,Phoenix,On-time,On-time,On-time,Missed,Missed,Late,High Risk
+CUST0397,45,183152.0,656.0,0.30519276,4,0,24835.0,0.13307107,retired,2,Standard,Los Angeles,On-time,Late,On-time,Missed,On-time,Late,Medium Risk
+CUST0398,64,170576.0,337.0,0.59189946,0,0,19733.0,0.31598766,Employed,14,Student,Los Angeles,Late,Missed,Missed,Late,On-time,Missed,High Risk
+CUST0399,50,198401.0,523.0,0.81651879,0,0,52217.0,0.21338044,retired,2,Business,Houston,Late,Missed,Missed,Missed,Late,On-time,High Risk
+CUST0400,22,86726.0,584.0,0.57597357,4,0,60278.0,0.1,retired,1,Student,New York,On-time,Late,On-time,Late,Missed,On-time,High Risk
+CUST0401,65,180421.0,762.0,0.86571872,1,0,91557.0,0.35525674,Employed,0,Student,Chicago,Missed,Missed,On-time,On-time,Missed,Late,Low Risk
+CUST0402,36,107658.0,306.0,0.90379322,4,0,55345.0,0.1891941,Unemployed,8,Gold,Los Angeles,On-time,Missed,Missed,On-time,Late,Late,High Risk
+CUST0403,21,57318.0,770.0,0.44630635,5,1,3091.0,0.36617895,Employed,8,Business,Los Angeles,On-time,On-time,On-time,Late,Late,On-time,Low Risk
+CUST0404,52,38524.0,563.0,0.36061205,4,0,32207.0,0.36378481,Employed,6,Student,New York,On-time,On-time,Missed,On-time,Late,Missed,High Risk
+CUST0405,66,161377.0,380.0,0.34770757,2,0,98999.0,0.328359,retired,2,Student,New York,Late,On-time,On-time,On-time,Missed,Missed,High Risk
+CUST0406,34,119573.0,360.0,0.19677284,6,0,90739.0,0.54968178,Employed,17,Business,Phoenix,Missed,Late,Late,Late,Missed,Late,High Risk
+CUST0407,61,167617.0,638.0,0.39631942,2,0,85780.0,0.28619482,retired,10,Business,Chicago,Missed,On-time,Missed,On-time,On-time,Late,Medium Risk
+CUST0408,45,107658.0,627.0,0.74153309,2,0,44303.0,0.27143604,Employed,6,Standard,New York,On-time,Missed,On-time,Late,Missed,Missed,Medium Risk
+CUST0409,47,71570.0,341.0,0.05919249,1,0,39582.0,0.36836724,Self-employed,8,Gold,Los Angeles,On-time,Late,Late,Late,On-time,Late,High Risk
+CUST0410,46,165580.0,734.0,0.29250932,1,0,1217.0,0.29445526,Employed,0,Business,Los Angeles,On-time,Late,Missed,On-time,Missed,On-time,Low Risk
+CUST0411,63,154487.0,595.0,0.47457371,4,0,89616.0,0.41604935,Employed,13,Business,Houston,On-time,Missed,Missed,Missed,Late,Missed,High Risk
+CUST0412,70,130359.0,835.0,0.32456296,2,0,47906.0,0.17311941,Employed,19,Platinum,New York,Missed,On-time,Late,Late,Late,Missed,Low Risk
+CUST0413,23,58919.0,784.0,0.39454281,1,0,45776.0,0.17478256,Employed,5,Business,Phoenix,Missed,On-time,Late,Missed,On-time,Late,Low Risk
+CUST0414,52,109074.0,401.0,0.39753407,0,0,61210.0,0.37658095,retired,6,Gold,Chicago,Late,Missed,On-time,On-time,Missed,Missed,High Risk
+CUST0415,58,152326.0,474.0,0.44849196,4,1,5626.0,0.18351891,Unemployed,9,Student,Phoenix,On-time,Missed,Late,Missed,On-time,Late,High Risk
+CUST0416,54,40934.0,694.0,0.35410906,5,0,62561.0,0.36090986,Unemployed,6,Student,Los Angeles,Missed,Late,Late,On-time,Missed,Late,Medium Risk
+CUST0417,41,126888.0,793.0,0.33775736,6,0,63412.0,0.33700029,Unemployed,1,Student,Phoenix,Late,On-time,On-time,Late,Missed,Late,Low Risk
+CUST0418,46,73243.0,595.0,0.68686195,3,0,62253.0,0.23055117,retired,3,Student,Los Angeles,Late,Late,Late,On-time,On-time,Late,High Risk
+CUST0419,66,107658.0,452.0,0.70993084,4,0,46333.0,0.33671702,Employed,16,Platinum,Los Angeles,Late,Late,Late,Late,On-time,On-time,High Risk
+CUST0420,63,65990.0,766.0,0.22389133,3,0,62253.0,0.17654076,Unemployed,0,Business,Los Angeles,Late,Late,Late,On-time,On-time,Missed,Low Risk
+CUST0421,70,180983.0,711.0,0.05,2,0,73733.0,0.20001001,Self-employed,9,Student,Los Angeles,Missed,Missed,Late,Missed,On-time,Missed,Low Risk
+CUST0422,48,196415.0,415.0,0.71267497,6,0,95276.0,0.27628123,Employed,18,Standard,Los Angeles,On-time,Late,Late,On-time,Missed,Missed,High Risk
+CUST0423,52,179506.0,398.0,0.25423992,3,0,59691.0,0.30789278,Employed,14,Student,Houston,On-time,Late,Missed,On-time,On-time,Missed,High Risk
+CUST0424,50,71570.0,634.0,0.54254897,2,1,36820.0,0.26963615,Employed,9,Business,Phoenix,Missed,Late,Missed,On-time,Late,Late,Medium Risk
+CUST0425,69,104588.0,811.0,0.18686563,0,0,65548.0,0.3433116,Unemployed,18,Student,Houston,Missed,On-time,Missed,Missed,Missed,Late,Low Risk
+CUST0426,38,146800.0,500.0,0.759551,3,0,29584.0,0.33884664,Employed,11,Platinum,Houston,Late,On-time,Missed,Missed,Late,Late,High Risk
+CUST0427,49,163216.0,768.0,1.00873358,6,0,60530.0,0.45293668,Employed,15,Gold,New York,Late,On-time,Missed,Late,Late,Missed,Low Risk
+CUST0428,40,193677.0,320.0,0.53656138,4,0,36913.0,0.29047147,Self-employed,8,Gold,New York,Missed,On-time,Missed,On-time,Late,Missed,High Risk
+CUST0429,50,38049.0,673.0,0.48117947,2,0,62342.0,0.41945634,Unemployed,14,Business,New York,On-time,Missed,On-time,Late,Late,On-time,Medium Risk
+CUST0430,20,129821.0,536.0,0.43557209,4,1,49798.0,0.39207255,Unemployed,16,Gold,Chicago,Missed,On-time,Missed,Late,Late,On-time,High Risk
+CUST0431,35,115235.0,691.0,0.65635986,6,0,95276.0,0.52939773,Self-employed,13,Gold,New York,Missed,On-time,Late,On-time,Late,Missed,Medium Risk
+CUST0432,42,108610.0,467.0,0.61353735,1,0,55812.0,0.2872742,Self-employed,17,Standard,Phoenix,On-time,Late,Missed,On-time,Late,Missed,High Risk
+CUST0433,59,31364.0,739.0,0.70069969,2,0,24851.0,0.25796413,Employed,1,Business,Houston,On-time,Late,On-time,Missed,On-time,Missed,Low Risk
+CUST0434,48,184160.0,572.0,0.3744167,3,0,78289.0,0.42576942,Unemployed,3,Business,Phoenix,Late,Late,Late,Late,Missed,Late,High Risk
+CUST0435,71,59238.0,401.0,0.56802354,2,0,20052.0,0.33854326,retired,17,Gold,New York,Missed,On-time,Missed,Missed,Missed,On-time,High Risk
+CUST0436,20,68682.0,339.0,0.39150639,4,0,88778.0,0.42816592,Unemployed,6,Gold,Chicago,Late,Missed,Late,On-time,On-time,Late,High Risk
+CUST0437,57,28807.0,794.0,0.28845687,0,0,95136.0,0.37167988,Employed,12,Gold,Chicago,Missed,Late,On-time,Missed,Late,Missed,Low Risk
+CUST0438,63,107658.0,799.0,0.49179692,2,0,41743.0,0.1,Employed,14,Platinum,Houston,Missed,On-time,Late,On-time,Late,On-time,Low Risk
+CUST0439,41,20569.0,427.0,0.31549745,3,0,87110.0,0.33763218,Employed,0,Student,Phoenix,Late,On-time,On-time,Late,On-time,On-time,High Risk
+CUST0440,67,25916.0,762.0,0.7347454,1,0,45776.0,0.33112159,Employed,10,Platinum,Los Angeles,Missed,Missed,Late,On-time,Missed,Late,Low Risk
+CUST0441,49,127566.0,328.0,0.32761592,5,0,82438.0,0.31331069,Employed,9,Business,Phoenix,Missed,Missed,Missed,Missed,Missed,Missed,High Risk
+CUST0442,64,33888.0,398.0,0.57270919,0,0,1806.0,0.2867757,Self-employed,4,Standard,New York,Missed,Late,Late,On-time,On-time,Missed,High Risk
+CUST0443,39,152162.0,446.0,0.37931554,1,0,4106.0,0.14078565,Employed,15,Student,Los Angeles,On-time,Late,On-time,On-time,On-time,On-time,High Risk
+CUST0444,40,170026.0,788.0,0.55541255,2,0,95376.0,0.38741769,Employed,10,Standard,Chicago,On-time,Missed,On-time,Late,On-time,On-time,Low Risk
+CUST0445,19,51187.0,549.0,0.39520069,4,0,65387.0,0.33737684,Employed,5,Business,Houston,Missed,Late,Late,On-time,Missed,Missed,High Risk
+CUST0446,44,108396.0,378.0,0.24855775,6,1,85678.0,0.41019567,Employed,8,Business,Houston,On-time,Late,On-time,Late,Missed,On-time,High Risk
+CUST0447,59,16062.0,690.0,0.59675455,4,0,73117.0,0.14612445,Employed,12,Standard,Chicago,Missed,On-time,On-time,Missed,Missed,On-time,Medium Risk
+CUST0448,19,167617.0,700.0,0.45291688,3,0,52256.0,0.35071345,retired,7,Standard,New York,Missed,Missed,Late,On-time,Missed,Missed,Low Risk
+CUST0449,43,187627.0,584.0,0.55719699,4,0,10778.0,0.27653407,Employed,13,Standard,Chicago,On-time,On-time,Missed,Missed,Missed,On-time,High Risk
+CUST0450,34,115235.0,781.0,0.41423141,0,0,62010.0,0.3143788,Employed,0,Business,New York,Missed,Late,On-time,On-time,Late,Missed,Low Risk
+CUST0451,57,107658.0,528.0,0.2344127,4,0,29845.0,0.27768404,Employed,16,Gold,Los Angeles,On-time,Late,On-time,On-time,On-time,Missed,High Risk
+CUST0452,50,99076.0,332.0,0.71663572,3,0,62010.0,0.35436079,Employed,4,Standard,Chicago,On-time,Missed,Missed,On-time,Missed,Missed,High Risk
+CUST0453,26,190333.0,462.0,0.64735155,5,1,29416.0,0.28371269,Employed,1,Student,New York,Late,Late,Missed,Missed,Late,Missed,High Risk
+CUST0454,60,65612.0,588.0,0.38660781,2,0,45776.0,0.19480851,Self-employed,8,Business,Los Angeles,Missed,Missed,On-time,Late,On-time,Missed,High Risk
+CUST0455,71,162851.0,622.0,0.51395584,6,0,77743.0,0.30864254,Employed,3,Platinum,Chicago,On-time,Missed,Late,Late,Missed,Missed,Medium Risk
+CUST0456,65,75566.0,338.0,0.7084039,2,0,83236.0,0.27858255,Self-employed,16,Platinum,Houston,Late,Missed,Late,On-time,Late,On-time,High Risk
+CUST0457,56,177993.0,739.0,0.40859233,4,0,24120.0,0.29166064,Self-employed,16,Student,Chicago,Late,Late,Missed,On-time,Late,On-time,Low Risk
+CUST0458,46,38049.0,758.0,0.4396231,1,0,71588.0,0.1,Employed,17,Gold,Phoenix,Late,Missed,Late,Missed,Late,On-time,Low Risk
+CUST0459,59,107658.0,350.0,0.5487265,2,0,24835.0,0.36826361,retired,15,Standard,Chicago,Missed,Late,On-time,On-time,Missed,Late,High Risk
+CUST0460,72,125448.0,354.0,0.40818179,5,0,45776.0,0.26853364,Unemployed,7,Business,Phoenix,Late,Late,Late,Missed,Late,Missed,High Risk
+CUST0461,43,146800.0,459.0,0.6714184,4,1,17913.0,0.16518464,Employed,10,Standard,Los Angeles,Missed,Missed,On-time,On-time,Late,Missed,High Risk
+CUST0462,52,134180.0,757.0,0.46621984,6,0,16693.0,0.39225635,Employed,17,Business,Chicago,Late,Missed,Late,Missed,Missed,On-time,Low Risk
+CUST0463,67,64922.0,658.0,0.34319283,3,0,67397.0,0.36363657,retired,9,Platinum,Los Angeles,On-time,Late,Late,Missed,On-time,On-time,Medium Risk
+CUST0464,42,107658.0,837.0,0.62172777,5,0,45776.0,0.26726798,retired,12,Standard,Los Angeles,On-time,Missed,On-time,Late,Late,Late,Low Risk
+CUST0465,41,24435.0,766.0,0.27157387,4,0,60530.0,0.18478306,Employed,16,Student,New York,Missed,On-time,Missed,Missed,Missed,Late,Low Risk
+CUST0466,30,107658.0,664.0,0.90297571,5,0,45776.0,0.31780307,Unemployed,17,Gold,Los Angeles,Missed,Missed,Missed,Late,On-time,On-time,Medium Risk
+CUST0467,24,193998.0,700.0,0.81649927,2,0,18952.0,0.31231061,retired,9,Student,Los Angeles,Missed,On-time,On-time,Late,Late,Missed,Low Risk
+CUST0468,74,164143.0,580.0,0.6026991,6,0,44449.0,0.39243343,Self-employed,15,Gold,Chicago,Missed,Late,On-time,Missed,Missed,Late,High Risk
+CUST0469,53,191615.0,796.0,0.5858662,3,0,42551.0,0.25562645,Unemployed,19,Standard,Chicago,Late,Late,On-time,Late,Late,Late,Low Risk
+CUST0470,62,75566.0,845.0,0.57648828,4,0,82482.0,0.41949221,Employed,4,Standard,Houston,Late,Late,Late,Missed,Late,Missed,Low Risk
+CUST0471,37,167424.0,813.0,0.40218104,0,0,33772.0,0.2459747,Unemployed,12,Gold,New York,On-time,On-time,Missed,Late,Missed,On-time,Low Risk
+CUST0472,18,53513.0,617.0,0.55946193,3,0,43870.0,0.16541682,Employed,17,Platinum,Los Angeles,Late,On-time,On-time,Missed,On-time,Late,Medium Risk
+CUST0473,25,155932.0,754.0,0.31537348,0,0,23685.0,0.18677172,Unemployed,16,Business,New York,On-time,Late,Late,Missed,On-time,Missed,Low Risk
+CUST0474,63,107658.0,475.0,0.60076368,5,0,75316.0,0.29375885,Self-employed,8,Student,Phoenix,Missed,On-time,Missed,Late,Late,Late,High Risk
+CUST0475,33,38049.0,508.0,0.67356939,1,0,60348.0,0.29344855,Employed,13,Student,Los Angeles,On-time,Late,On-time,Late,Late,Late,High Risk
+CUST0476,31,169786.0,822.0,0.42438278,3,0,48437.0,0.33278611,Employed,16,Student,New York,Late,Missed,Late,On-time,On-time,Missed,Low Risk
+CUST0477,29,52744.0,796.0,0.38097964,5,0,44439.0,0.2909626,Employed,3,Standard,Houston,On-time,Late,Missed,Missed,Missed,Late,Low Risk
+CUST0478,68,24435.0,307.0,0.2575046,0,1,20374.0,0.39773185,Employed,17,Student,Houston,On-time,On-time,Missed,Late,Missed,On-time,High Risk
+CUST0479,40,87474.0,429.0,0.79159105,2,0,26417.0,0.27389059,Unemployed,19,Business,Los Angeles,On-time,Late,Missed,On-time,On-time,On-time,High Risk
+CUST0480,32,86726.0,799.0,0.39686719,2,0,54622.0,0.10037237,retired,14,Business,Phoenix,Late,On-time,On-time,Missed,Late,On-time,Low Risk
+CUST0481,45,59482.0,346.0,0.46025219,1,0,85678.0,0.28789033,Employed,10,Gold,Houston,Late,On-time,On-time,Missed,On-time,Late,High Risk
+CUST0482,51,59811.0,792.0,0.56003112,3,0,45776.0,0.1,Employed,11,Standard,Houston,Late,Late,Late,On-time,On-time,Late,Low Risk
+CUST0483,19,107658.0,766.0,0.55644153,3,0,45776.0,0.3271391,Employed,8,Business,Phoenix,Missed,On-time,Late,Late,Missed,Late,Low Risk
+CUST0484,49,147396.0,401.0,0.64931202,3,0,7468.0,0.4057193,Employed,12,Platinum,New York,Missed,On-time,On-time,Late,Missed,On-time,High Risk
+CUST0485,40,116570.0,556.0,0.42413402,5,0,76567.0,0.20137755,Employed,14,Standard,Houston,Missed,On-time,Late,Missed,On-time,On-time,High Risk
+CUST0486,39,39285.0,567.0,0.27226641,6,0,37463.0,0.44185567,Employed,14,Standard,Chicago,Missed,Missed,On-time,Late,Missed,Late,High Risk
+CUST0487,68,43732.0,524.0,0.23726694,6,0,53553.0,0.38428312,retired,4,Business,Houston,On-time,Late,On-time,On-time,On-time,On-time,High Risk
+CUST0488,42,188420.0,550.0,0.38414895,1,0,86846.0,0.42064802,Unemployed,18,Platinum,New York,On-time,Missed,Late,Missed,Missed,On-time,High Risk
+CUST0489,39,115497.0,665.0,0.30962991,3,0,64110.0,0.31895639,Self-employed,19,Gold,New York,Late,Missed,Late,On-time,On-time,Missed,Medium Risk
+CUST0490,39,153877.0,618.0,0.43927666,5,0,36029.0,0.20072348,Employed,13,Business,Los Angeles,On-time,Missed,On-time,On-time,Late,On-time,Medium Risk
+CUST0491,66,54954.0,825.0,0.76151576,2,0,77743.0,0.37808154,Self-employed,16,Platinum,Chicago,Late,Missed,On-time,On-time,Missed,On-time,Low Risk
+CUST0492,69,177993.0,818.0,0.42454436,0,0,32630.0,0.23753991,Employed,17,Standard,New York,Missed,Missed,Missed,Late,Late,On-time,Low Risk
+CUST0493,59,191517.0,813.0,0.42446983,5,0,23047.0,0.31178845,Unemployed,2,Platinum,Phoenix,Missed,Missed,Late,Late,On-time,Late,Low Risk
+CUST0494,23,168487.0,306.0,0.49672025,6,0,5539.0,0.2828649,Unemployed,1,Standard,Chicago,Missed,On-time,On-time,On-time,Missed,On-time,High Risk
+CUST0495,32,107658.0,811.0,0.418875,6,1,16699.0,0.41246959,Employed,0,Business,Chicago,Late,Late,Late,On-time,On-time,On-time,Low Risk
+CUST0496,71,48307.0,688.0,0.48652175,2,0,12707.0,0.3730327,retired,9,Business,Phoenix,On-time,On-time,Missed,On-time,On-time,Late,Medium Risk
+CUST0497,60,86180.0,836.0,0.60817384,2,1,45595.0,0.29194342,Unemployed,18,Student,Houston,On-time,On-time,Late,Late,Late,Missed,Low Risk
+CUST0498,54,152326.0,847.0,0.67695021,0,0,44449.0,0.10483928,Employed,16,Student,Phoenix,On-time,Late,Late,On-time,Late,Missed,Low Risk
+CUST0499,50,105852.0,343.0,0.70064264,2,1,11155.0,0.23647725,Employed,11,Student,Phoenix,Late,On-time,Late,Missed,On-time,Missed,High Risk
+CUST0500,25,40945.0,442.0,0.91137044,1,0,36968.0,0.37042223,Self-employed,0,Business,Houston,Missed,Late,Late,On-time,Late,On-time,High Risk
